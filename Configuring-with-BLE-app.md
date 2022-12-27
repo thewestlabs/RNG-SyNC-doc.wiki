@@ -5,5 +5,7 @@ The web based BLE app [RNG SyNC Configurator](https://thewestlabs.github.io/RNG-
 <img width="400" alt="app desktop" src="https://user-images.githubusercontent.com/111796612/209609911-ae33f51f-6bad-4d02-96a3-659c775627f2.png">
 
 ### Mobile - Configuring MQQT   
-Give your username and password for your local MQQT/ Home Assistant
-<img width="319" alt="Screenshot 2022-12-26 at 4 04 55 PM" src="https://user-images.githubusercontent.com/111796612/209610163-48e00cb8-af04-4189-95ab-84fd06ba41ec.png">
+
+<img width="300" alt="Screenshot 2022-12-26 at 4 04 55 PM" src="https://user-images.githubusercontent.com/111796612/209610163-48e00cb8-af04-4189-95ab-84fd06ba41ec.png">
+
+Give your username and password for your local MQQT/ Home Assistant  
