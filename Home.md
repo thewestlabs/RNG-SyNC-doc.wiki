@@ -11,3 +11,5 @@ PCB dimensions: 2.4"x1.7" (60mmx44mm)
 * Fully assembled PCB with MAX3232 chip and RJ12 female connector
 * Onboard BLE chip for configuring device
 * Easily programmable Raspberry Pi Pico W with headers
+
+[Next -> Configuring with BLE app](https://github.com/thewestlabs/RNG-SyNC-doc/wiki/Configuring-with-BLE-app)
