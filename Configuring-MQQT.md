@@ -4,7 +4,7 @@ Enable the MQQT toggle button, enter your server address, client username and pa
 
 <img width="300" alt="Screenshot 2022-12-26 at 4 04 55 PM" src="https://user-images.githubusercontent.com/111796612/209610163-48e00cb8-af04-4189-95ab-84fd06ba41ec.png">
 
-#### Home Assistant
+### Home Assistant
 
 For creating dashboard using MQQT, add the following to your home assistant `configuration.yaml`.
 
@@ -38,9 +38,9 @@ mqtt:
     - name: "Temperature"
       state_topic: "rngsolar"
       unit_of_measurement: "°F"
-      value_template: "{{ value_json.controller_temperature_f }}"
+      value_template: "{{ value_json.controller_temperature }}"
 ```
 
-
+If you want to toggle Fahrenheit to Celsius, you can do that easily from the Home tab in the BLE app.
 
 
