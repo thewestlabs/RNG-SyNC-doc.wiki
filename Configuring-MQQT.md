@@ -23,24 +23,19 @@ mqtt:
       state_topic: "rngsolar"
       unit_of_measurement: "W"
       value_template: "{{ value_json.pv_power }}"
-    - name: "Load power"
+    - name: "Solar current"
       state_topic: "rngsolar"
-      unit_of_measurement: "W"
-      value_template: "{{ value_json.load_power }}"
+      unit_of_measurement: "A"
+      value_template: "{{ value_json.pv_current }}"
     - name: "Power generation today"
       state_topic: "rngsolar"
       unit_of_measurement: "Wh"
       value_template: "{{ value_json.power_generation_today }}"
-    - name: "Power consumption today"
-      state_topic: "rngsolar"
-      unit_of_measurement: "Wh"
-      value_template: "{{ value_json.power_consumption_today }}"
     - name: "Temperature"
       state_topic: "rngsolar"
       unit_of_measurement: "°F"
       value_template: "{{ value_json.controller_temperature }}"
 ```
-
-If you want to toggle Fahrenheit to Celsius, you can do that easily from the Home tab in the BLE app.
+There are more fields like `charging_status`, `pv_voltage`, `power_consumption_today`, `battery_current` etc. If you want to toggle Fahrenheit and Celsius, you can easily do that from the Home tab in the BLE app.
 
 
