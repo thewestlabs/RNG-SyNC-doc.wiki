@@ -3,6 +3,6 @@
 
 <img width="400" alt="app desktop" src="https://user-images.githubusercontent.com/111796612/210016519-80bb8d28-ce22-42aa-9aac-d8913cbb98d1.png">  
 
-**Note:** You have to be in close proximity (aprox 6ft) with the device to use the app.
+**Note:** You have to be in close proximity (within 6ft) with the device to use the app.
 
 [Next -> Configuring PVOutput](https://github.com/thewestlabs/RNG-SyNC-doc/wiki/Configuring-PVOutput)
