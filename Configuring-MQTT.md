@@ -1,12 +1,12 @@
-### Configuring MQQT   
+### Configuring MQTT   
 
-Enable the MQQT toggle button, enter your server address, client username and password of your local MQQT and press save. The device should reboot in a few seconds.
+Enable the MQTT toggle button, enter your server address, client username and password of your local MQTT and press save. The device should reboot in a few seconds.
 
 <img width="300" alt="Screenshot 2022-12-26 at 4 04 55 PM" src="https://user-images.githubusercontent.com/111796612/209610163-48e00cb8-af04-4189-95ab-84fd06ba41ec.png">
 
 ### Home Assistant
 
-For creating dashboard using MQQT, add the following to your home assistant `configuration.yaml`.
+For creating dashboard using MQTT, add the following to your home assistant `configuration.yaml`.
 
 ```yaml
 mqtt:
