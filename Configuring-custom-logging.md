@@ -1,5 +1,5 @@
 ### Custom logging
-You can upload the data to custom server using this feature. The POST data is sent as JSON in the following format
+You can upload the data to custom server using this feature. The POST request body is sent as JSON in the following format
 ```json
 {
     "charging_status": "mppt",
@@ -14,5 +14,16 @@ You can upload the data to custom server using this feature. The POST data is se
     "battery_current": 1.2
 }
 ```
+
 #### Authentication header
-This value is sent as header `Authorization: Bearer <auth-header>`
+This optional value is sent as HTTP header `Authorization: Bearer <auth-header>`
+
+Example php code at the server:
+```php
+$headers = getallheaders();
+if ($headers['Authorization'] != "Bearer 123456789") {
+    header( 'HTTP/1.0 403 Forbidden', true, 403 );
+    die('403 Forbidden');
+}
+$json_data = json_decode(file_get_contents('php://input'), true);
+```
