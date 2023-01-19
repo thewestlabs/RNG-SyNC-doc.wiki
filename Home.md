@@ -12,7 +12,7 @@ PCB dimensions: 2.4"x1.7" (60mmx44mm)
 * Onboard BLE chip for configuring device
 * Easily programmable Raspberry Pi Pico W with headers
 
-### How to configure
+### Configure device
 * [BLE App Overview](https://github.com/thewestlabs/RNG-SyNC-doc/wiki/BLE-App)
 * [Configure Custom Logging](https://github.com/thewestlabs/RNG-SyNC-doc/wiki/Configuring-custom-logging)
 * [Configure MQTT](https://github.com/thewestlabs/RNG-SyNC-doc/wiki/Configuring-MQTT)
