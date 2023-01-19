@@ -1,5 +1,5 @@
 ### Custom logging
-You can upload the data to custom server using this feature. The POST request body is sent as JSON in the following format
+You can upload the data to your own server using this feature. The POST request body is sent as JSON in the following format
 ```json
 {
     "charging_status": "mppt",
