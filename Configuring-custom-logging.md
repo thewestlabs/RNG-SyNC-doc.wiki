@@ -28,6 +28,7 @@ if ($headers['Authorization'] != "Bearer 123456789") {
 $json_data = json_decode(file_get_contents('php://input'), true);
 ```
 
+However, note that a microcontroller has limited resources to make ssl encrypted requests, so if the calls are failing, use http instead of https.
 
 ### Next
 
