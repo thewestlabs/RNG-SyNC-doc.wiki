@@ -5,4 +5,8 @@
 
 **Note:** You have to be in close proximity (within 6ft) with the device to use the app. This is designed as a way to configure the device, and is not recommended for live monitoring.
 
-[Next -> Configuring PVOutput](https://github.com/thewestlabs/RNG-SyNC-doc/wiki/Configuring-PVOutput)
+### Next
+
+* [Configure Custom Logging](https://github.com/thewestlabs/RNG-SyNC-doc/wiki/Configuring-custom-logging)
+* [Configure MQTT](https://github.com/thewestlabs/RNG-SyNC-doc/wiki/Configuring-MQTT)
+* [Configure PVOutput](https://github.com/thewestlabs/RNG-SyNC-doc/wiki/Configuring-PVOutput)
