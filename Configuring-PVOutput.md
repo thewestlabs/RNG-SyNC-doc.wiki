@@ -7,4 +7,8 @@
 Enter the API Key and System Id you have received while creating a PVOutput account. Free accounts has a cap of max one request per minute.
 
 
-[Next -> Configuring MQTT](https://github.com/thewestlabs/RNG-SyNC-doc/wiki/Configuring-MQTT)
+
+### Next
+
+* [Configure Custom Logging](https://github.com/thewestlabs/RNG-SyNC-doc/wiki/Configuring-custom-logging)
+* [Configure MQTT](https://github.com/thewestlabs/RNG-SyNC-doc/wiki/Configuring-MQTT)
