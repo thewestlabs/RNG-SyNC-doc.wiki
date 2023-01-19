@@ -27,3 +27,9 @@ if ($headers['Authorization'] != "Bearer 123456789") {
 }
 $json_data = json_decode(file_get_contents('php://input'), true);
 ```
+
+
+### Next
+
+* [Configure PVOutput](https://github.com/thewestlabs/RNG-SyNC-doc/wiki/Configuring-PVOutput)
+* [Configure MQTT](https://github.com/thewestlabs/RNG-SyNC-doc/wiki/Configuring-MQTT)
