@@ -39,3 +39,7 @@ mqtt:
 There are more fields like `charging_status`, `pv_voltage`, `power_consumption_today`, `battery_current` etc. If you want to toggle Fahrenheit and Celsius, you can easily do that from the Home tab in the BLE app.
 
 
+### Next
+
+* [Configure PVOutput](https://github.com/thewestlabs/RNG-SyNC-doc/wiki/Configuring-PVOutput)
+* [Configure Custom Logging](https://github.com/thewestlabs/RNG-SyNC-doc/wiki/Configuring-custom-logging)
