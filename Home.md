@@ -14,6 +14,6 @@ PCB dimensions: 2.4"x1.7" (60mmx44mm)
 
 ### Configure device
 * [BLE App Overview](https://github.com/thewestlabs/RNG-SyNC-doc/wiki/BLE-App)
+* [Configure PVOutput](https://github.com/thewestlabs/RNG-SyNC-doc/wiki/Configuring-PVOutput)
 * [Configure Custom Logging](https://github.com/thewestlabs/RNG-SyNC-doc/wiki/Configuring-custom-logging)
 * [Configure MQTT](https://github.com/thewestlabs/RNG-SyNC-doc/wiki/Configuring-MQTT)
-* [Configure PVOutput](https://github.com/thewestlabs/RNG-SyNC-doc/wiki/Configuring-PVOutput)
