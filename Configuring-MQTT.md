@@ -2,7 +2,7 @@
 
 Enable the MQTT toggle button, enter your server address, client username and password of your local MQTT and press save. The device should reboot in a few seconds.
 
-<img width="300" alt="Screenshot 2022-12-26 at 4 04 55 PM" src="https://user-images.githubusercontent.com/111796612/213350029-586616d0-f562-4f19-add7-ef611daa66dd.png">
+<img width="300" alt="Screenshot 2023-01-26 at 12 25 06 AM" src="https://user-images.githubusercontent.com/111796612/214789178-29e34a11-7853-45cd-b65f-2cd842046099.png">
 
 
 ### Home Assistant
