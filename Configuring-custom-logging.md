@@ -1,4 +1,7 @@
 ### Custom logging
+
+<img width="300" alt="Screenshot 2023-01-26 at 12 18 24 AM" src="https://user-images.githubusercontent.com/111796612/214788335-593b7ee5-5fc7-4e77-9ecb-1612014f7a49.png">
+
 You can upload the data to your own server using this feature. The POST request body is sent as JSON in the following format:
 ```json
 {
@@ -15,7 +18,6 @@ You can upload the data to your own server using this feature. The POST request 
 }
 ```
 
-<img width="300" alt="Screenshot 2023-01-26 at 12 18 24 AM" src="https://user-images.githubusercontent.com/111796612/214788335-593b7ee5-5fc7-4e77-9ecb-1612014f7a49.png">
 
 #### Authentication header
 This optional value is sent as HTTP header `Authorization: Bearer <auth-header>`
