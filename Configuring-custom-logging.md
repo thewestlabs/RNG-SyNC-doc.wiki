@@ -1,6 +1,6 @@
 ### Custom logging
 
-<img width="300" alt="Screenshot 2023-01-26 at 12 18 24 AM" src="https://user-images.githubusercontent.com/111796612/214788335-593b7ee5-5fc7-4e77-9ecb-1612014f7a49.png">
+<img width="300" alt="Screenshot 2023-01-26 at 12 40 59 AM" src="https://user-images.githubusercontent.com/111796612/214792607-5e528db2-043f-409d-977b-36fe832412cc.png">
 
 You can upload the data to your own server using this feature. The POST request body is sent as JSON in the following format:
 ```json
