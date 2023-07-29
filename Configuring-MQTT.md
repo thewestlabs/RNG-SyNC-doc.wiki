@@ -2,8 +2,9 @@
 
 Enable the MQTT toggle button, enter your server address, client username and password of your local MQTT and press save. The device should reboot in a few seconds.
 
-<img width="300" alt="Screenshot 2023-01-26 at 12 25 06 AM" src="https://user-images.githubusercontent.com/111796612/214789178-29e34a11-7853-45cd-b65f-2cd842046099.png">
-
+<img width="300" alt="Screenshot 2023-01-26 at 12 25 06 AM" src="https://user-images.githubusercontent.com/111796612/214789178-29e34a11-7853-45cd-b65f-2cd842046099.png">  
+ 
+_**Note:**_ Its recommended to use IP address instead of host name (ie, `homeassistant.local`) as I've seen Pico W struggling to resolve host name.
 
 ### Home Assistant
 
