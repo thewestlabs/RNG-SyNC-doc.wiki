@@ -1,21 +1,19 @@
 ### Configuring MQTT & Home Assistant
 
-Enable the MQTT toggle button, enter your server address, client username and password of your local MQTT and press save. The dpage should refresh in a few seconds.
+Enable the MQTT toggle button, enter your server address, client username and password of your local MQTT and press save. The page should refresh in a few seconds.
 
 <table><tr>
 <td>
 <img width="280" src="https://github.com/thewestlabs/RNG-SyNC-doc/assets/111796612/48d881cc-db6f-4f0e-9c42-2eeca5e72a98">  
 </td>
 <td>
-<img width="400" src="https://github.com/thewestlabs/RNG-SyNC-doc/assets/111796612/b3d0ecef-7c07-48e6-9eef-bc2eeb9279bd">
+<img width="420" src="https://github.com/thewestlabs/RNG-SyNC-doc/assets/111796612/b3d0ecef-7c07-48e6-9eef-bc2eeb9279bd">
 </td>
 </tr></table>
 
-
-
-
  
 If you have turned on auto discovery, wait for a minute and you should be able to see the device in home assistant (Go to Settings > Devices and look for Renogy). 
+
 _**Note:**_ Its recommended to use IP address instead of host name (ie, not `homeassistant.local`) as I've seen Pico W struggling to resolve host name.
 
 ### Manually configuring
