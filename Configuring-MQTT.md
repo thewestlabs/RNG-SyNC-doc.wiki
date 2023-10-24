@@ -1,14 +1,23 @@
-### Configuring MQTT   
+### Configuring MQTT & Home Assistant
 
-Enable the MQTT toggle button, enter your server address, client username and password of your local MQTT and press save. The device should reboot in a few seconds.
+Enable the MQTT toggle button, enter your server address, client username and password of your local MQTT and press save. The dpage should refresh in a few seconds.
 
-<img width="300" alt="Screenshot 2023-01-26 at 12 25 06 AM" src="https://user-images.githubusercontent.com/111796612/214789178-29e34a11-7853-45cd-b65f-2cd842046099.png">  
+<table><tr>
+<td>
+<img width="280" src="https://github.com/thewestlabs/RNG-SyNC-doc/assets/111796612/48d881cc-db6f-4f0e-9c42-2eeca5e72a98">  
+</td>
+<td>
+<img width="400" alt="Screenshot 2023-10-23 at 9 45 22 PM" src="https://github.com/thewestlabs/RNG-SyNC-doc/assets/111796612/4d33a1ee-931b-4cc4-8708-7a87c43af0f2">
+</td>
+</tr></table>
+
  
-_**Note:**_ Its recommended to use IP address instead of host name (ie, `homeassistant.local`) as I've seen Pico W struggling to resolve host name.
+If you have turned on auto discovery, wait for a minute and you should be able to see the device in home assistant (Go to Settings > Devices and look for Renogy). 
+_**Note:**_ Its recommended to use IP address instead of host name (ie, not `homeassistant.local`) as I've seen Pico W struggling to resolve host name.
 
-### Home Assistant
+### Manually configuring
 
-For creating dashboard using MQTT, add the following to your home assistant `configuration.yaml`.
+If you are using an older model without discovery, manually create entities by adding the following to your home assistant `configuration.yaml`. (Or contact the store for a free firmware upgrade)
 
 ```yaml
 mqtt:
