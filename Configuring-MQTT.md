@@ -7,9 +7,11 @@ Enable the MQTT toggle button, enter your server address, client username and pa
 <img width="280" src="https://github.com/thewestlabs/RNG-SyNC-doc/assets/111796612/48d881cc-db6f-4f0e-9c42-2eeca5e72a98">  
 </td>
 <td>
-<img width="400" alt="Screenshot 2023-10-23 at 9 45 22 PM" src="https://github.com/thewestlabs/RNG-SyNC-doc/assets/111796612/4d33a1ee-931b-4cc4-8708-7a87c43af0f2">
+<img width="400" alt="Screenshot 2023-10-23 at 9 45 22 PM" src="https://github.com/thewestlabs/RNG-SyNC-doc/assets/111796612/e73e8964-8d4a-4559-bb68-435d1754e967">
 </td>
 </tr></table>
+
+
 
  
 If you have turned on auto discovery, wait for a minute and you should be able to see the device in home assistant (Go to Settings > Devices and look for Renogy). 
