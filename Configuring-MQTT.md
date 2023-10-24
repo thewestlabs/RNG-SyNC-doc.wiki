@@ -7,9 +7,10 @@ Enable the MQTT toggle button, enter your server address, client username and pa
 <img width="280" src="https://github.com/thewestlabs/RNG-SyNC-doc/assets/111796612/48d881cc-db6f-4f0e-9c42-2eeca5e72a98">  
 </td>
 <td>
-<img width="400" alt="Screenshot 2023-10-23 at 9 45 22 PM" src="https://github.com/thewestlabs/RNG-SyNC-doc/assets/111796612/e73e8964-8d4a-4559-bb68-435d1754e967">
+<img width="400" src="https://github.com/thewestlabs/RNG-SyNC-doc/assets/111796612/b3d0ecef-7c07-48e6-9eef-bc2eeb9279bd">
 </td>
 </tr></table>
+
 
 
 
