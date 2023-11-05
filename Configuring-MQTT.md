@@ -12,7 +12,7 @@ Enable the MQTT toggle button, enter your server address, client username and pa
 </tr></table>
 
  
-If you have turned on auto discovery, wait for a minute and you should be able to see the device in home assistant (Go to Settings > Devices > MQTT and look for Renogy). 
+If you have turned on auto discovery, wait for a minute and you should be able to see the device in home assistant (Go to Settings > Devices > MQTT and look for Renogy). If you purchased the device before Nov 2023 [read this](https://github.com/thewestlabs/RNG-SyNC-doc/wiki/MQTT-on-older-devices).
 
 _**Note:**_ Its recommended to use IP address instead of host name (ie, not `homeassistant.local`) as I've seen Pico W struggling to resolve host name.
 
