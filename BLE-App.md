@@ -4,7 +4,7 @@
 <img width="400" alt="app desktop" src="https://user-images.githubusercontent.com/111796612/213350119-61781a43-22af-41b7-bae7-7ca4a17c6b48.png">  
 
 
-**Note:** You have to be in close proximity with the device to use the app. The BLE feature is primarily designed as a tool for configuring the device, and is not recommended for live monitoring.
+**Note:** The BLE feature is primarily designed as a tool for configuring the device, and is not recommended for live monitoring.
 
 ### Next
 
