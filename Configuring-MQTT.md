@@ -16,7 +16,7 @@ If you have turned on auto discovery, wait for a minute and you should be able t
 
 _**Notes:**_ 
 - Its recommended to use IP address instead of host name (ie, not `homeassistant.local`) as I've seen Pico W struggling to resolve host name.
-- If you are using multiple RNG SyNC units, remember to give different MQTT topic names to the different units (ex: rngsync01, rngsync02 etc).
+- If you are using multiple RNG SyNC units, remember to give different MQTT topic names to the each unit (ex: rngsync01, rngsync02 etc).
 
 ### Manually configuring
 
