@@ -16,7 +16,7 @@
 
 ## Manually configuring MQTT
 
-If you do not use discovery in Home Assistant, follow these steps manually create entities in your `configuration.yaml`. 
+If you do not use auto-discovery in Home Assistant, follow these steps to manually create entities in your `configuration.yaml`. 
 
 ```yaml
 mqtt:
