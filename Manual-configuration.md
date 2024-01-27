@@ -1,9 +1,9 @@
 ## Manualy deploying firmware to Pico W
 
-  1. Connect Pico to your laptop while pressing BOOTSEL button and copy the firmware [uf2](https://micropython.org/download/rp2-pico-w/rp2-pico-w-latest.uf2) file to Pico. (The Pico will now restart and will disappear from file system)
+  1. Connect Pico to your laptop while pressing BOOTSEL button and copy the firmware [uf2](https://micropython.org/download/rp2-pico-w/rp2-pico-w-latest.uf2) file to Pico. (Pico will now restart and will disappear from file system)
   2. Download and install thonny editor ([thonny.org](https://thonny.org/)), enable View -> File
-  3. Download and unzip the RNG-SyNC source code provided.
-  4. Connect Pico to laptop (Do not press BOOTSEL now, [read more](https://www.electromaker.io/blog/article/electromaker-educator-getting-started-with-the-pico-w)), select Pico micropython on Thonny bottom menu and press 'Stop' button.
+  3. Download and unzip the RNG-SyNC source code provided with your order.
+  4. Connect Pico to laptop (do not press BOOTSEL now), select Pico device on Thonny bottom menu and press 'Stop' button.
   5. Upload the entire code to your Pico W using Thonny editor .
 <table>
 <tr><td>
@@ -11,7 +11,8 @@
 </td>
 <td><img width="400" src="https://github.com/thewestlabs/RNG-SyNC-doc/assets/111796612/1fe46954-1631-4d4e-a119-23d387fede1b" /></td></tr>
 </table>
-  6. Connect the module to your Rover and configure using [Bluetooth app](https://github.com/thewestlabs/RNG-SyNC-doc/wiki/BLE-App). 
+
+  6. Connect the module to your Rover and configure using [Bluetooth app](https://github.com/thewestlabs/RNG-SyNC-doc/wiki/BLE-App)
 
 ## Manually configuring MQTT
 
