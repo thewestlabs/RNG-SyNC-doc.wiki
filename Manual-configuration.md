@@ -60,4 +60,4 @@ mqtt:
       device_class: "restart"
 ```
 
-There are more fields like `charging_status`, `pv_voltage`, `power_consumption_today`, `battery_current`, `load_current`, `load_power`, `effective_current`  etc. Use [MQTT Explorer](http://mqtt-explorer.com/) to inspect the topic `rngsync` to know more about all the fields. Learn more about device classes [here](https://www.home-assistant.io/integrations/sensor). If you want to toggle Fahrenheit and Celsius, you can easily do that from the Home tab in the BLE app. 
+There are more fields like `charging_status`, `load_power` etc. Use [MQTT Explorer](http://mqtt-explorer.com/) to inspect the topic `rngsync` to know more about all the fields. Learn more about device classes [here](https://www.home-assistant.io/integrations/sensor). If you want to toggle Fahrenheit and Celsius, you can easily do that from the Home tab in the BLE app. 
