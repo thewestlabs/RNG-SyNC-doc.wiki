@@ -6,7 +6,7 @@ RNG SyNC is a compact WiFi adapter for Renogy¹ brand charge controllers. You ca
 
 ### Hardware
 
-* Fully assembled PCB with MAX3232 chip and RJ12 female connector
+* Fully assembled PCB with MAX3232 chip and RJ12 female socket
 * Onboard WiFi and BLE
 * Easily programmable Raspberry Pi Pico W with micropython
 
