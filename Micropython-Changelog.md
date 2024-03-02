@@ -1,4 +1,4 @@
-# RNG SyNC Firmware Changelog
+# Firmware Changelog
 ```
 Mar 2, 2024
 Add battery current to WiFi monitoring page
