@@ -9,7 +9,7 @@
 To use the app, simply go to this URL from your Chrome/Bluefy browser - 
 [RNG SyNC App](https://thewestlabs.github.io/RNG-SyNC-doc/).
 
-|Platform|Support|
+|Platform|Browser|
 -|-|
 |Mac/Windows | Chrome |
 |Android| Chrome |
