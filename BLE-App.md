@@ -1,8 +1,8 @@
 ### Web based bluetooth app
 
-**Note:** DO NOT attempt to pair the device with your mobile. This module uses BLE and works directly from the app.
-
 **RNG SyNC App** is a free web based app provided to configure different settings like WiFi and cloud uploads. The webapp is natively supported in desktop and android chrome browsers. In iOS devices you have to use [Bluefy](https://apps.apple.com/us/app/bluefy-web-ble-browser/id1492822055) browser. Please note the BLE feature is primarily designed as a tool for configuring the device, and is not recommended for live monitoring.
+
+**Note:** DO NOT attempt to pair the device with your mobile. This module uses BLE and works directly from the app.
 
 <img width="400" alt="app desktop" src="https://user-images.githubusercontent.com/111796612/213350119-61781a43-22af-41b7-bae7-7ca4a17c6b48.png">  
 
