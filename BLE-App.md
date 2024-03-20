@@ -13,7 +13,7 @@ To use the app, simply go to this URL from your Chrome/Bluefy browser -
 -|-|
 |Mac/Windows | Chrome |
 |Android| Chrome |
-|iOS Webkit|Bluefy|
+|iOS|Bluefy|
 |Linux|❌|
 
 
