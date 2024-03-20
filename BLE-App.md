@@ -4,7 +4,9 @@
 <img width="400" alt="app desktop" src="https://user-images.githubusercontent.com/111796612/213350119-61781a43-22af-41b7-bae7-7ca4a17c6b48.png">  
 
 
-**Note:** The BLE feature is primarily designed as a tool for configuring the device, and is not recommended for live monitoring.
+**Notes:** 
+- The BLE feature is primarily designed as a tool for configuring the device, and is not recommended for live monitoring.
+- Do not attempt to pair the device with your mobile. This module uses BLE and works directly from the app.
 
 ### Next
 
