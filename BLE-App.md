@@ -7,8 +7,17 @@
 <img width="400" alt="app desktop" src="https://user-images.githubusercontent.com/111796612/213350119-61781a43-22af-41b7-bae7-7ca4a17c6b48.png">  
 
 To use the app, simply go to this URL from your Chrome/Bluefy browser - 
-[RNG SyNC App](https://thewestlabs.github.io/RNG-SyNC-doc/). Please note the BLE feature is primarily designed as a tool for configuring the device, and is not recommended for live monitoring.
+[RNG SyNC App](https://thewestlabs.github.io/RNG-SyNC-doc/).
 
+|Browser|Support|
+-|-|
+|Mac/Windows | Chrome |
+|Android| Chrome |
+|iOS Webkit|Bluefy|
+|Linux|❌|
+
+
+Please note the BLE feature is primarily designed as a tool for configuring the device, and is not recommended for live monitoring.
 
 ### Next
 
