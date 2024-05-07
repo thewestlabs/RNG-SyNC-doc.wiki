@@ -1,5 +1,9 @@
 # Firmware Changelog
 ```
+
+May 7, 2024
+Fix blank WiFi monitoring page issue in the evening
+
 Mar 2, 2024
 Add battery current to WiFi monitoring page
 
