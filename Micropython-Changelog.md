@@ -13,6 +13,9 @@ Option to turn off bluetooth
 Jan 23, 2024
 Solar power day's history chart in WiFi page
 
+Jan 13, 2024
+Add battery temperature
+ 
 Jan 9, 2024
 Add local WiFi monitoring feature
 
