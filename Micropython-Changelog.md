@@ -1,6 +1,9 @@
 # Firmware Changelog
 ```
 
+Jun 4, 2024
+Enable retain flag for MQTT state
+
 May 7, 2024
 Fix blank WiFi monitoring page issue in the evening
 
