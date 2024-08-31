@@ -1,5 +1,7 @@
 # Firmware Changelog
 ```
+Aug 31, 2024
+Add support for configuring through WiFi (after initial setup with BLE)
 
 Jun 4, 2024
 Enable retain flag for MQTT state
