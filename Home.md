@@ -11,7 +11,7 @@ RNG SyNC is a compact WiFi adapter for Renogy¹ brand charge controllers. You ca
 * Easily programmable Raspberry Pi Pico W with micropython
 
 ### WiFi Monitoring
-<img width="260" src="https://github.com/thewestlabs/RNG-SyNC-doc/assets/111796612/322a2ccc-e51e-45a1-8306-59fc45efce49">
+<img width="260" src="https://github.com/user-attachments/assets/9bc0caa9-9b97-4485-a00e-19d744b75eb4">
 
 
 ### Configure device
