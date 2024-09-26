@@ -1,5 +1,9 @@
 # Firmware Changelog
 ```
+
+Sept 26, 2024
+Fixes for RS485 data communication
+
 Aug 31, 2024
 Add experimental support for configuring through WiFi (after initial setup with BLE)
 
