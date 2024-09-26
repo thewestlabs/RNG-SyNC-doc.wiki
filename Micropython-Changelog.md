@@ -5,7 +5,7 @@ Sept 26, 2024
 Fixes for RS485 data communication
 
 Aug 31, 2024
-Add experimental support for configuring through WiFi (after initial setup with BLE)
+Add experimental support for configuring through WiFi (still use BLE for initial setup)
 
 Jun 4, 2024
 Enable retain flag for MQTT state
