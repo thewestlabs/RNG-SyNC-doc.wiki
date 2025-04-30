@@ -2,7 +2,7 @@ In case you face any issues (pvoutput not logging etc), please follow the instru
 
 ### Simple debugging
 
-1. Find your device IP from the Bluetooth app. 
+1. Find your device IP Address from the Bluetooth app. 
 2. Go to your WiFi debug page `http://YOURIP/debug`.
 
 ### Advanced debugging
