@@ -9,7 +9,7 @@ You should be able to see basic debugging information on this page.
 
 ### Advanced debugging
 
-1. Connect the module to your laptop using a micro usb cable (while connected to the controller)
+1. Connect the module to your laptop using a micro usb cable (while data cable connected to the controller)
 2. Visit this [Debugging page](https://thewestlabs.github.io/RNG-SyNC-doc/serial.html) on your laptop chrome browser
 3. Click on search button and connect to the usb serial device
 
