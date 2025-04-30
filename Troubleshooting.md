@@ -6,8 +6,8 @@ In case you face any issues (pvoutput not logging etc), please follow the instru
 
 ### Advanced debugging
 
-1. Connect the device to your laptop using micro usb cable and connect to the controller using data cable.
-2. Visit this [Debugging page](https://thewestlabs.github.io/RNG-SyNC-doc/serial.html) on your chrome browser
+1. Connect the module to your laptop using a micro usb cable (while connected to the controller)
+2. Visit this [Debugging page](https://thewestlabs.github.io/RNG-SyNC-doc/serial.html) on your laptop chrome browser
 3. Click on search button and connect to the usb serial device
 
 You should be able to see detailed logs on the page. If you are contacting me please send me these logs.
