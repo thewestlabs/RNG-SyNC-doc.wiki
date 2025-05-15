@@ -20,6 +20,6 @@ You should be able to see detailed logs on the page. If you are contacting me, p
 
 Are you connected to internet (not just WiFi)? Does the Bluetooth app say your time is invalid? Are you uploading too often? Ideal interval for PVOutput is 5 mins. 
 
-**2. Not able to upload to Home Assistant MQTT** 
+**2. Not able to upload to Home Assistant/MQTT** 
 
 Are you using host name? Pico has trouble resolving host name, so always use IP.
