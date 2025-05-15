@@ -22,4 +22,4 @@ Are you connected to internet (not just WiFi)? Does the Bluetooth app say your t
 
 **2. Not able to upload to Home Assistant/MQTT** 
 
-Are you using host name? Pico has trouble resolving host name, so always use IP.
+Are you using host name? Pico has trouble resolving host name, so always use IP. Are you able to connect to MQTT using [MQTT Explorer](http://mqtt-explorer.com/)?
