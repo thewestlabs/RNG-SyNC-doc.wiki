@@ -14,3 +14,12 @@ You should be able to see basic debugging information on this page.
 3. Click on search button and connect to the usb serial device
 
 You should be able to see detailed logs on the page. If you are contacting me, please include these logs and possibly screenshots of your ble app.
+
+### FAQ
+**1. Not able to upload to PVOutput** 
+
+Are you connected to internet (not just WiFi)? Does the Bluetooth app say your time is invalid? Are you uploading too often? Ideal interval for PVOutput is 5 mins. 
+
+**2. Not able to upload to Home Assistant MQTT** 
+
+Are you using IP address or host name? Pico has trouble resolving host name, so always use IP.
