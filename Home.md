@@ -1,12 +1,11 @@
 # RNG-SyNC wiki
 
-RNG SyNC is a compact WiFi adapter for Renogy¹ brand charge controllers. You can use it to monitor and log your solar system data to third party cloud or local MQTT service. The device has been tested with Renogy Rover series controllers, however it might also work with other 'SRNE' compatible RS232 devices like Rich Solar.
+RNG SyNC is a compact WiFi adapter for Renogy¹ brand charge controllers. You can use it to monitor and log your solar system data to third party cloud or local MQTT service. The device has been tested with Renogy Rover series controllers, however it might also work with other 'SRNE' compatible RS232/RS485 devices like Rich Solar.
 
-<img src="https://github.com/thewestlabs/RNG-SyNC-doc/assets/111796612/c814bc65-79ce-46b3-81dc-db1501bf9b8b" width="380px" />
 
 ### Hardware
 
-* Fully assembled PCB with MAX3232 chip and RJ12 female socket
+* Fully assembled PCB with RJ12/RJ45 female socket
 * Onboard WiFi and BLE
 * Easily programmable Raspberry Pi Pico W with micropython
 
