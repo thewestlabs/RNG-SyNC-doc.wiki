@@ -12,3 +12,4 @@ Enter the API Key and System Id you have received while creating a PVOutput acco
 
 * [Configure Custom Logging](https://github.com/thewestlabs/RNG-SyNC-doc/wiki/Configuring-custom-logging)
 * [Configure MQTT](https://github.com/thewestlabs/RNG-SyNC-doc/wiki/Configuring-MQTT)
+* [Troubleshooting](https://github.com/thewestlabs/RNG-SyNC-doc/wiki/Troubleshooting)
